@@ -20,13 +20,16 @@ html{scroll-behavior:smooth}
   summary::-webkit-details-marker{display:none}
   details[open] .faqplus{transform:rotate(45deg)}
   .warmpanel{background:#2A2348 url(assets/partners-panel.jpg) 0 0/100% 100% no-repeat}
+  .sitehead{position:sticky;top:0;z-index:50;box-shadow:0 2px 16px rgba(10,8,30,0.28)}
+  @media (max-width:760px){.sitehead{position:relative}}
+  [id]{scroll-margin-top:96px}
 
 </style>
 </head>
 <body>
 <div style="font-family:'Inter',sans-serif;color:#231B14;background:#FFF9F1;min-height:100%">
 
-  <header class="dusk" style="position:relative">
+  <header class="dusk sitehead">
     <div style="max-width:1200px;margin:0 auto;padding:14px 32px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px">
       <a href="index.html" class="navbtn" style="display:flex;align-items:baseline;gap:10px;padding:8px 0;text-decoration:none" aria-label="SCAD Industry Étoile home">
         <span style="font-weight:300;font-size:26px;letter-spacing:3px;background:linear-gradient(180deg,#FFFFFF 0%,#FBE7C6 55%,#F0B96A 100%);-webkit-background-clip:text;background-clip:text;color:transparent">SCAD</span>

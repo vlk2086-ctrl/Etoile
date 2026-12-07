@@ -25,6 +25,9 @@ html{scroll-behavior:smooth}
   summary::-webkit-details-marker{display:none}
   details[open] .faqplus{transform:rotate(45deg)}
   .warmpanel{background:#2A2348 url(assets/partners-panel.jpg) 0 0/100% 100% no-repeat}
+  .sitehead{position:sticky;top:0;z-index:50;box-shadow:0 2px 16px rgba(10,8,30,0.28)}
+  @media (max-width:760px){.sitehead{position:relative}}
+  [id]{scroll-margin-top:96px}
 
 
   body{margin:0}
@@ -51,7 +54,7 @@ html{scroll-behavior:smooth}
 <body>
 <div style="font-family:'Inter',sans-serif;color:#231B14;background:#FFF9F1;min-height:100%">
 
-  <header class="dusk" style="position:relative">
+  <header class="dusk sitehead">
     <div style="max-width:1200px;margin:0 auto;padding:14px 32px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px">
       <a href="index.html" class="navbtn" style="display:flex;align-items:baseline;gap:10px;padding:8px 0;text-decoration:none" aria-label="SCAD Industry Étoile home">
         <span style="font-weight:300;font-size:26px;letter-spacing:3px;background:linear-gradient(180deg,#FFFFFF 0%,#FBE7C6 55%,#F0B96A 100%);-webkit-background-clip:text;background-clip:text;color:transparent">SCAD</span>
@@ -86,9 +89,9 @@ html{scroll-behavior:smooth}
           <div style="flex:1 1 400px;min-width:0">
             <div style="font-family:'Fraunces',serif;font-style:italic;font-weight:300;font-size:24px;color:#B5581F;margin-bottom:16px">What members do</div>
             <div style="display:flex;flex-direction:column;gap:12px;font-size:16px;line-height:1.6;color:#4A3F30">
-              <div style="display:flex;gap:12px"><div style="width:7px;height:7px;background:#B5581F;transform:rotate(45deg);margin-top:9px;flex:none"></div><div>Meet 2 to 3 times a year, virtually or in person in Savannah, Atlanta, or Lacoste</div></div>
+              <div style="display:flex;gap:12px"><div style="width:7px;height:7px;background:#B5581F;transform:rotate(45deg);margin-top:9px;flex:none"></div><div>Meet at least once a year, ahead of the annual Étoile convening, virtually or in person in Savannah, Atlanta, or Lacoste</div></div>
               <div style="display:flex;gap:12px"><div style="width:7px;height:7px;background:#B5581F;transform:rotate(45deg);margin-top:9px;flex:none"></div><div>Review curriculum and emerging skill needs for the programs in your vanguard</div></div>
-              <div style="display:flex;gap:12px"><div style="width:7px;height:7px;background:#B5581F;transform:rotate(45deg);margin-top:9px;flex:none"></div><div>Evaluate select student work and give direct feedback</div></div>
+              <div style="display:flex;gap:12px"><div style="width:7px;height:7px;background:#B5581F;transform:rotate(45deg);margin-top:9px;flex:none"></div><div>Review student work against each program's goals for what graduates should know and be able to do, individually when asked during the year</div></div>
               <div style="display:flex;gap:12px"><div style="width:7px;height:7px;background:#B5581F;transform:rotate(45deg);margin-top:9px;flex:none"></div><div>Flag emerging roles, tools, and skill gaps before they reach the broader market</div></div>
               <div style="display:flex;gap:12px"><div style="width:7px;height:7px;background:#B5581F;transform:rotate(45deg);margin-top:9px;flex:none"></div><div>Connect SCAD talent to internships, mentorships, and entry level roles</div></div>
               <div style="display:flex;gap:12px"><div style="width:7px;height:7px;background:#B5581F;transform:rotate(45deg);margin-top:9px;flex:none"></div><div>Serve as an occasional guest voice in classes, critiques, or SCAD industry events</div></div>
@@ -107,10 +110,35 @@ html{scroll-behavior:smooth}
           </div>
       </div>
       <div class="dusk" style="border-radius:6px;padding:34px 36px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(200px,100%),1fr));gap:24px">
-        <div><div style="font-family:'Fraunces',serif;font-weight:600;font-size:34px;color:#FBE7C6">2 to 3</div><div style="font-size:12px;letter-spacing:1.5px;color:#D9C6A8;font-weight:600;margin-top:4px">VANGUARD MEETINGS PER YEAR</div></div>
+        <div><div style="font-family:'Fraunces',serif;font-weight:600;font-size:34px;color:#FBE7C6">1+</div><div style="font-size:12px;letter-spacing:1.5px;color:#D9C6A8;font-weight:600;margin-top:4px">VANGUARD MEETINGS PER YEAR</div></div>
         <div><div style="font-family:'Fraunces',serif;font-weight:600;font-size:34px;color:#FBE7C6">90 min</div><div style="font-size:12px;letter-spacing:1.5px;color:#D9C6A8;font-weight:600;margin-top:4px">TO A HALF DAY PER MEETING</div></div>
-        <div><div style="font-family:'Fraunces',serif;font-weight:600;font-size:34px;color:#FBE7C6">2 to 3 hrs</div><div style="font-size:12px;letter-spacing:1.5px;color:#D9C6A8;font-weight:600;margin-top:4px">ANNUAL REVIEW OF STUDENT WORK</div></div>
+        <div><div style="font-family:'Fraunces',serif;font-weight:600;font-size:34px;color:#FBE7C6">As needed</div><div style="font-size:12px;letter-spacing:1.5px;color:#D9C6A8;font-weight:600;margin-top:4px">INDIVIDUAL REVIEWS AND GUIDANCE</div></div>
         <div><div style="font-family:'Fraunces',serif;font-weight:600;font-size:34px;color:#FBE7C6">1 year</div><div style="font-size:12px;letter-spacing:1.5px;color:#D9C6A8;font-weight:600;margin-top:4px">RENEWABLE TERM</div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="dusk" style="padding:96px 32px">
+    <div style="max-width:1200px;margin:0 auto">
+      <div style="font-size:12px;letter-spacing:4px;color:#E7C793;font-weight:600;margin-bottom:12px">MEASURING WHAT MATTERS</div>
+      <h2 style="margin:0 0 18px;font-family:'Fraunces',serif;font-weight:400;font-size:clamp(30px,3.4vw,42px);line-height:1.12;color:#FFF4E2">Are our graduates ready? Our Vanguards help us answer.</h2>
+      <p style="margin:0 0 40px;max-width:780px;font-size:17px;line-height:1.75;color:#EADFCB;text-wrap:pretty">Every SCAD program defines the knowledge and skills its graduates should have by the time they finish. Vanguard members lead the industries those graduates are preparing to enter, which makes them the right judges of whether a program is delivering on that promise.</p>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(260px,100%),1fr));gap:18px">
+        <div style="padding:28px 26px;border-radius:6px;background:rgba(255,255,255,0.06);border:1px solid rgba(246,226,192,0.18)">
+          <div style="font-family:'Fraunces',serif;font-weight:600;font-size:40px;line-height:1;color:#F0B96A">1</div>
+          <div style="margin:14px 0 8px;font-family:'Fraunces',serif;font-size:22px;line-height:1.25;color:#FFF4E2">Programs set the goals</div>
+          <div style="font-size:15px;line-height:1.65;color:#EADFCB">Each program names the knowledge and skills every graduate should leave with.</div>
+        </div>
+        <div style="padding:28px 26px;border-radius:6px;background:rgba(255,255,255,0.06);border:1px solid rgba(246,226,192,0.18)">
+          <div style="font-family:'Fraunces',serif;font-weight:600;font-size:40px;line-height:1;color:#F0B96A">2</div>
+          <div style="margin:14px 0 8px;font-family:'Fraunces',serif;font-size:22px;line-height:1.25;color:#FFF4E2">Vanguards review the work</div>
+          <div style="font-size:15px;line-height:1.65;color:#EADFCB">At regular points in the year, each Vanguard reviews a curated selection of student work against those goals.</div>
+        </div>
+        <div style="padding:28px 26px;border-radius:6px;background:rgba(255,255,255,0.06);border:1px solid rgba(246,226,192,0.18)">
+          <div style="font-family:'Fraunces',serif;font-weight:600;font-size:40px;line-height:1;color:#F0B96A">3</div>
+          <div style="margin:14px 0 8px;font-family:'Fraunces',serif;font-size:22px;line-height:1.25;color:#FFF4E2">Programs keep improving</div>
+          <div style="font-size:15px;line-height:1.65;color:#EADFCB">Their findings show where a program is strong and where it needs to change, and keep its goals current with what the field expects.</div>
+        </div>
       </div>
     </div>
   </section>
